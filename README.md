@@ -165,8 +165,28 @@ works offline and shows you what you really listen to.**
       Sign in with Google to back up your <b>stats, history, playlists and likes</b> and keep them the same on every phone. Your music files are never uploaded.
     </td>
     <td width="50%" valign="top">
-      <h4>Import from YouTube</h4>
-      Paste a link or share one from the YouTube app. Tunique saves the <b>original audio</b> on your phone, with no conversion. It can split long mixes into separate songs and import whole playlists.
+      <h4>Bring your playlists over</h4>
+      Paste or share a playlist or album link from <b>Spotify, Apple Music, Deezer or JioSaavn</b>. Check the matches, then save them as a playlist with the right names and covers. Tap <b>Check for new songs</b> later to keep it up to date.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Import from a link</h4>
+      Paste a link from <b>YouTube, YouTube Music, SoundCloud, Bandcamp or Audiomack</b>. Tunique saves the <b>original audio</b> on your phone, with no conversion. It can split long mixes into separate songs and import whole playlists.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Lyrics and details, found for you</h4>
+      Songs without lyrics get <b>synced lyrics</b> from LRCLIB. <b>Fix details and cover</b> looks up the right album, year and cover on MusicBrainz.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Your Spotify history</h4>
+      Import your Spotify listening history so your stats and history start from day one. Big or private Spotify playlists come in as a CSV file.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Song lists</h4>
+      Import a plain list of songs, one "Artist - Title" per line, and Tunique finds them all.
     </td>
   </tr>
   <tr>
