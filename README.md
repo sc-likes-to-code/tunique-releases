@@ -39,7 +39,7 @@ works offline and shows you what you really listen to.**
     </td>
     <td align="center" width="33%" valign="top">
       <h3>No ads, ever</h3>
-      No subscription, no ads and no tracking of what you play.
+      No subscription, no ads and nothing to pay for.
     </td>
     <td align="center" width="33%" valign="top">
       <h3>Yours</h3>
@@ -174,8 +174,8 @@ Works on **Android 8.0 or newer**. You don't need a GitHub account.
 
 | File | Pick it when |
 |---|---|
-| **`Tunique-x.y.z-arm64.apk`** | Almost always. Smaller, and works on nearly every phone from the last several years. |
-| `Tunique-x.y.z.apk` | The arm64 file says the app isn't compatible with your phone. Bigger, works everywhere. |
+| <nobr>**`Tunique-x.y.z-arm64.apk`**</nobr> | Almost always. Smaller, and works on nearly every phone from the last several years. |
+| <nobr>`Tunique-x.y.z.apk`</nobr> | The arm64 file says the app isn't compatible with your phone. Bigger, works everywhere. |
 
 **2. Install it.** Open the downloaded file. If Android asks, allow your browser or Files app to **install unknown apps**, then tap **Install**.
 
@@ -195,7 +195,7 @@ When Settings → About says a new version is out, tap it, download the new APK 
 - **No account needed.** Everything works without signing in, except Friends and backup.
 - **Your music stays on your phone.** Audio files are never uploaded anywhere.
 - **Sharing is off until you turn it on.** Friends only see what you're playing, or your stats, if you switch that on in Settings.
-- **No ads, no trackers and nothing to pay for.**
+- **No ads and nothing to pay for.** The app only sends anonymous crash reports and usage counts, so bugs get fixed. Never your songs or what you play.
 
 ## Questions
 
