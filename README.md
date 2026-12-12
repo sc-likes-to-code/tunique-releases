@@ -1,30 +1,259 @@
+<div align="center">
+
+<img src="images/icon.png" alt="Tunique icon" width="112">
+
 # Tunique
 
-Your music, offline and ad-free. A fast Android player for the songs on your phone, with real listening stats, synced lyrics, playlists, friends and a yearly Wrapped.
+### All your music. None of the noise.
 
-This page only hosts the app's installers. Get the newest one under **[Releases](../../releases/latest)**.
+A fast, ad-free music player for Android that plays the songs on your phone,<br>
+works offline and shows you what you really listen to.
+
+<br>
+
+[![Latest release](https://img.shields.io/github/v/release/sc-likes-to-code/tunique-releases?style=for-the-badge&label=Latest&color=FFB020&labelColor=17171A)](https://github.com/sc-likes-to-code/tunique-releases/releases/latest)
+[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-FFB020?style=for-the-badge&logo=android&logoColor=white&labelColor=17171A)](#install)
+[![Free, no ads](https://img.shields.io/badge/Free-No%20ads-FFB020?style=for-the-badge&labelColor=17171A)](#private-by-design)
+[![Downloads](https://img.shields.io/github/downloads/sc-likes-to-code/tunique-releases/total?style=for-the-badge&label=Downloads&color=FFB020&labelColor=17171A)](https://github.com/sc-likes-to-code/tunique-releases/releases)
+
+<br>
+
+<a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest">
+  <img src="https://img.shields.io/badge/Download%20for%20Android-FFB020?style=for-the-badge&logo=android&logoColor=17171A&labelColor=FFB020&color=FFB020" alt="Download for Android" height="48">
+</a>
+
+<br><br>
+
+<a href="#features">Features</a> &nbsp;•&nbsp;
+<a href="#install">Install</a> &nbsp;•&nbsp;
+<a href="#update">Update</a> &nbsp;•&nbsp;
+<a href="#questions">Questions</a>
+
+<br><br>
+
+<img src="images/banner.png" alt="Tunique on three phones: Stats, Now Playing and Library" width="100%">
+
+</div>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3>Offline</h3>
+      Plays the music already on your phone. No internet, no streaming, no buffering.
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>No ads, ever</h3>
+      No subscription, no ads and no tracking of what you play.
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Yours</h3>
+      Your songs stay on your phone. Stats, playlists and likes are yours to keep.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Features
+
+<table>
+  <tr>
+    <td width="38%" align="center"><img src="images/home.png" alt="Home screen" width="250"></td>
+    <td width="62%">
+      <h3>Home</h3>
+      <p>Open the app and press play. Home picks up where you left off.</p>
+      <ul>
+        <li><b>Shuffle all</b> and <b>Liked songs</b> one tap away</li>
+        <li><b>Today's top 3</b> and how long you've listened today</li>
+        <li><b>Recently played</b> and <b>smart playlists</b> that fill themselves</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Now Playing</h3>
+      <p>Big cover art and every control within reach of your thumb.</p>
+      <ul>
+        <li><b>Gapless</b> playback, shuffle, repeat and a queue you can reorder</li>
+        <li>Keeps playing in the background, with <b>lock-screen, Bluetooth and headset</b> controls</li>
+        <li>Pauses for calls, and remembers your queue and position after a restart</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/now-playing.png" alt="Now Playing screen" width="250"></td>
+  </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/library.png" alt="Library screen" width="250"></td>
+    <td width="62%">
+      <h3>Library</h3>
+      <p>Finds the songs on your phone by itself and stays smooth with thousands of them.</p>
+      <ul>
+        <li>Songs, playlists, artists, albums, genres and folders</li>
+        <li><b>Instant search</b> and liked songs</li>
+        <li>Plays <b>MP3, M4A, Opus, OGG, FLAC, WAV and AAC</b></li>
+        <li>Playlists with drag-to-reorder, custom covers and M3U import and export</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Stats and history</h3>
+      <p>See what you really listen to, by day, week or month.</p>
+      <ul>
+        <li>Hours listened, plays, <b>top songs and top artists</b></li>
+        <li>A listening heatmap and day streaks</li>
+        <li>Full listening history, kept until <i>you</i> delete it</li>
+        <li>A song counts after <b>30 seconds or half its length</b>, whichever comes first</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/stats.png" alt="Stats screen" width="250"></td>
+  </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/lyrics.png" alt="Lyrics screen" width="250"></td>
+    <td width="62%">
+      <h3>Lyrics</h3>
+      <p>Sing along, line by line.</p>
+      <ul>
+        <li>Reads lyrics saved in your songs and from <code>.lrc</code> files</li>
+        <li><b>Synced lyrics</b> follow the music. Tap a line to jump to it</li>
+        <li>Paste or edit lyrics for any song</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Sound</h3>
+      <p>Make it sound the way you like.</p>
+      <ul>
+        <li><b>Equalizer</b> with presets</li>
+        <li>Playback speed, fades between songs and volume leveling</li>
+        <li><b>Sleep timer</b> that stops the music for you</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/sound.png" alt="Sound screen" width="250"></td>
+  </tr>
+</table>
+
+### And there's more
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Friends</h4>
+      Add friends with an <b>invite code</b>. See what they're playing, compare your stats and open the playlists they share. Their songs are matched to the ones on your phone, and you can see which ones you're missing.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Wrapped</h4>
+      Your <b>month or year in music</b>: minutes listened, top songs and artists, your longest streak and whether you're a morning or night listener. Share it as an image.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Backup and sync</h4>
+      Sign in with Google to back up your <b>stats, history, playlists and likes</b> and keep them the same on every phone. Your music files are never uploaded.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Import from YouTube</h4>
+      Paste a link or share one from the YouTube app. Tunique saves the <b>original audio</b> on your phone, with no conversion. It can split long mixes into separate songs and import whole playlists.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Dark and light</h4>
+      A clean Material 3 design in amber. Pick dark or light in Settings.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Update notices</h4>
+      Settings → About tells you when a new version is out and opens the download page for you.
+    </td>
+  </tr>
+</table>
+
+<br>
 
 ## Install
 
-1. On your Android phone (Android 8.0 or newer), open **[the latest release](../../releases/latest)**.
-2. Under **Assets**, download **`Tunique-x.y.z-arm64.apk`**. It works on almost every phone from the last several years.
-   If it says the app isn't compatible, download **`Tunique-x.y.z.apk`** instead (bigger, works everywhere).
-3. Open the downloaded file. If Android asks, allow your browser or Files app to **install unknown apps**, then tap **Install**.
-4. If Google Play Protect says it doesn't recognise the app, tap **More details → Install anyway**. That message only means the app isn't from the Play Store.
-5. Open Tunique and allow access to your music. It finds the songs on your phone by itself.
+Works on **Android 8.0 or newer**. You don't need a GitHub account.
+
+**1. Download the app.** On your phone, open the **[latest release](https://github.com/sc-likes-to-code/tunique-releases/releases/latest)** and scroll to **Assets**.
+
+| File | Pick it when |
+|---|---|
+| **`Tunique-x.y.z-arm64.apk`** | Almost always. Smaller, and works on nearly every phone from the last several years. |
+| `Tunique-x.y.z.apk` | The arm64 file says the app isn't compatible with your phone. Bigger, works everywhere. |
+
+**2. Install it.** Open the downloaded file. If Android asks, allow your browser or Files app to **install unknown apps**, then tap **Install**.
+
+**3. Get past Play Protect.** If Google Play Protect says it doesn't recognise the app, tap **More details → Install anyway**. That only means the app isn't from the Play Store.
+
+**4. Open Tunique** and allow access to your music. It finds your songs by itself.
 
 ## Update
 
-1. Download the new APK from **[the latest release](../../releases/latest)**.
-2. Open it and tap **Update**. It installs **over** the old version.
+When Settings → About says a new version is out, tap it, download the new APK and tap **Update**. It installs over the old version and keeps everything.
 
-> **Don't uninstall Tunique to update.** Uninstalling deletes your stats, history, likes and playlists from the phone (unless you signed in and backed them up).
+> [!IMPORTANT]
+> **Don't uninstall Tunique to update.** Uninstalling deletes your stats, history, likes and playlists from the phone, unless you signed in and backed them up.
 
-You can see your version in Tunique → Settings → About.
+## Private by design
 
-## Good to know
+- **No account needed.** Everything works without signing in, except Friends and backup.
+- **Your music stays on your phone.** Audio files are never uploaded anywhere.
+- **Sharing is off until you turn it on.** Friends only see what you're playing, or your stats, if you switch that on in Settings.
+- **No ads, no trackers and nothing to pay for.**
 
-- **Signing in is optional.** Sign in with Google (Settings → Account) to back up your stats, history, playlists and likes, and to use Friends. Your music files are never uploaded.
-- **Friends:** Friends tab → share your invite code, or add a friend with theirs. What you're playing and your stats are only shared if you turn those switches on.
-- **Music stops when the screen is off?** Open Settings → **Keep music playing** and follow the steps for your phone.
-- **Wrapped:** Stats tab → ✨ for your month or year in music.
+## Questions
+
+<details>
+<summary><b>The music stops when my screen is off</b></summary>
+<br>
+Some phones close apps in the background to save battery. Open <b>Settings → Keep music playing</b> and follow the steps for your phone's brand.
+</details>
+
+<details>
+<summary><b>How do I add a friend?</b></summary>
+<br>
+Sign in with Google first. Then open the <b>Friends</b> tab and share your invite code, or tap <b>Add a friend</b> and type theirs.
+</details>
+
+<details>
+<summary><b>Where is Wrapped?</b></summary>
+<br>
+Open the <b>Stats</b> tab and tap the sparkle icon at the top.
+</details>
+
+<details>
+<summary><b>Which version do I have?</b></summary>
+<br>
+Open <b>Settings → About</b>. It also tells you when a newer version is out.
+</details>
+
+<details>
+<summary><b>A YouTube download failed</b></summary>
+<br>
+YouTube changes things from time to time. Open <b>Settings → Update downloader</b> and try again.
+</details>
+
+<details>
+<summary><b>Is it safe to install an app from outside the Play Store?</b></summary>
+<br>
+Install Tunique only from this page. Every release here is signed with the same key, so updates install over the old version, and Android won't accept an update signed with a different key.
+</details>
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest">
+  <img src="https://img.shields.io/badge/Get%20Tunique-FFB020?style=for-the-badge&logo=android&logoColor=17171A&labelColor=FFB020&color=FFB020" alt="Get Tunique" height="40">
+</a>
+
+<br><br>
+
+<img src="images/icon.png" alt="" width="40">
+
+<sub>Made for people who still own their music.</sub><br>
+<sub>Only download audio you have the right to keep.</sub>
+
+</div>
