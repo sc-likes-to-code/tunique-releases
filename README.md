@@ -1,13 +1,11 @@
 <div align="center">
 
-<img src="images/icon.png" alt="Tunique icon" width="112">
+<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: Stats, Now Playing and Library" width="100%">
 
-# Tunique
+<br><br>
 
-### All your music. None of the noise.
-
-A fast, ad-free music player for Android that plays the songs on your phone,<br>
-works offline and shows you what you really listen to.
+**A fast, ad-free music player for Android that plays the songs on your phone,<br>
+works offline and shows you what you really listen to.**
 
 <br>
 
@@ -19,7 +17,7 @@ works offline and shows you what you really listen to.
 <br>
 
 <a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest">
-  <img src="https://img.shields.io/badge/Download%20for%20Android-FFB020?style=for-the-badge&logo=android&logoColor=17171A&labelColor=FFB020&color=FFB020" alt="Download for Android" height="48">
+  <img src="images/download.svg" alt="Download for Android" width="300">
 </a>
 
 <br><br>
@@ -28,10 +26,6 @@ works offline and shows you what you really listen to.
 <a href="#install">Install</a> &nbsp;•&nbsp;
 <a href="#update">Update</a> &nbsp;•&nbsp;
 <a href="#questions">Questions</a>
-
-<br><br>
-
-<img src="images/banner.png" alt="Tunique on three phones: Stats, Now Playing and Library" width="100%">
 
 </div>
 
@@ -246,7 +240,7 @@ Install Tunique only from this page. Every release here is signed with the same 
 <div align="center">
 
 <a href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest">
-  <img src="https://img.shields.io/badge/Get%20Tunique-FFB020?style=for-the-badge&logo=android&logoColor=17171A&labelColor=FFB020&color=FFB020" alt="Get Tunique" height="40">
+  <img src="images/download.svg" alt="Download for Android" width="260">
 </a>
 
 <br><br>
