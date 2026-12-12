@@ -127,21 +127,38 @@ works offline and shows you what you really listen to.**
     </td>
     <td width="38%" align="center"><img src="images/sound.png" alt="Sound screen" width="250"></td>
   </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/friends.png" alt="Friends tab" width="185"> <img src="images/friend.png" alt="A friend's page comparing stats" width="185"></td>
+    <td width="62%">
+      <h3>Friends</h3>
+      <p>Music is better together, and your privacy stays yours.</p>
+      <ul>
+        <li>Add friends with an <b>invite code</b>, no searching or usernames</li>
+        <li>See what they're <b>listening to right now</b></li>
+        <li><b>Compare stats</b> for the week or month, with their top songs and artists</li>
+        <li>Open the <b>playlists they share</b>, matched to the songs on your phone, and see which ones you're missing</li>
+        <li>Nothing is shared until you turn it on</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Wrapped</h3>
+      <p>Your month or year in music, on one card.</p>
+      <ul>
+        <li><b>Minutes listened</b>, plays, and how many songs and artists</li>
+        <li>Your <b>top 5 songs</b> and top artists</li>
+        <li>Your longest streak, your biggest day, and whether you're a <b>morning person or a night owl</b></li>
+        <li><b>Share it as an image</b> in one tap</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/wrapped.png" alt="Wrapped summary card" width="250"></td>
+  </tr>
 </table>
 
 ### And there's more
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Friends</h4>
-      Add friends with an <b>invite code</b>. See what they're playing, compare your stats and open the playlists they share. Their songs are matched to the ones on your phone, and you can see which ones you're missing.
-    </td>
-    <td width="50%" valign="top">
-      <h4>Wrapped</h4>
-      Your <b>month or year in music</b>: minutes listened, top songs and artists, your longest streak and whether you're a morning or night listener. Share it as an image.
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Backup and sync</h4>
