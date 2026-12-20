@@ -71,6 +71,8 @@ works offline and shows you what you really listen to.**
       <p>Big cover art and every control within reach of your thumb.</p>
       <ul>
         <li><b>Gapless</b> playback, shuffle, repeat and a queue you can reorder</li>
+        <li>Skip back or ahead 10 seconds, and play and pause fade in and out gently</li>
+        <li>Mark your <b>favourite moment</b> of a song, then play all of them back to back in <b>Best bits</b></li>
         <li>Keeps playing in the background, with <b>lock-screen, Bluetooth and headset</b> controls</li>
         <li>Pauses for calls, and remembers your queue and position after a restart</li>
       </ul>
@@ -87,6 +89,7 @@ works offline and shows you what you really listen to.**
         <li><b>Instant search</b> and liked songs</li>
         <li>Plays <b>MP3, M4A, Opus, OGG, FLAC, WAV and AAC</b></li>
         <li>Playlists with drag-to-reorder, custom covers and M3U import and export</li>
+        <li>Long-press to pick several songs to queue, like, add to a playlist or delete</li>
       </ul>
     </td>
   </tr>
@@ -122,7 +125,7 @@ works offline and shows you what you really listen to.**
       <ul>
         <li><b>Equalizer</b> with presets</li>
         <li>Playback speed, fades between songs and volume leveling</li>
-        <li><b>Sleep timer</b> that stops the music for you</li>
+        <li><b>Sleep timer</b> that fades the music out slowly</li>
       </ul>
     </td>
     <td width="38%" align="center"><img src="images/sound.png" alt="Sound screen" width="250"></td>
@@ -154,6 +157,57 @@ works offline and shows you what you really listen to.**
     </td>
     <td width="38%" align="center"><img src="images/wrapped.png" alt="Wrapped summary card" width="250"></td>
   </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/studio.png" alt="Studio screen" width="250"></td>
+    <td width="62%">
+      <h3>Studio</h3>
+      <p>For singing and playing along.</p>
+      <ul>
+        <li><b>Change the key</b> of any song without changing its speed</li>
+        <li><b>Loop any part</b>, slow it down to practise, and speed it up a little with each repeat</li>
+        <li>Save sections like the chorus, with <b>notes</b> for chords or where to breathe</li>
+        <li>A <b>waveform</b> to jump around the song, and Tunique guesses its <b>key and tempo</b></li>
+        <li>Keeps track of how long you practised each song. Everything is remembered per song</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Mood mixes</h3>
+      <p>Playlists that make themselves from how your songs sound.</p>
+      <ul>
+        <li><b>Energetic, Happy, Focus, Chill and Melancholy</b>, right on Home</li>
+        <li>Tunique listens to each song's tempo, key, loudness and brightness <b>on your phone</b>. Nothing is sent anywhere</li>
+        <li>Needs about 30 songs, and keeps learning as you add more</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/mood-mix.png" alt="A mood mix" width="250"></td>
+  </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/ambient.png" alt="Ambient sounds mixer" width="185"> <img src="images/alarms.png" alt="Alarm editor" width="185"></td>
+    <td width="62%">
+      <h3>Sleep and wake</h3>
+      <p>Fall asleep to your music and wake up to it too.</p>
+      <ul>
+        <li>A <b>sleep timer</b> that fades your music out slowly, so it never stops with a jolt</li>
+        <li><b>Ambient sounds</b> to play under your music: rain, waves, wind, fireplace and brown noise. Mix them as you like</li>
+        <li><b>Wake-up alarms</b> that ring with a song you choose, or a different liked song each morning, and get louder gently</li>
+        <li>Alarms ring even when Tunique is closed or the phone has restarted, with Snooze and Stop on the lock screen</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Home screen widget</h3>
+      <p>Control your music without opening the app.</p>
+      <ul>
+        <li>Cover, song and artist, with <b>previous, play/pause and next</b></li>
+        <li>One row by default. Make it taller for a big cover</li>
+        <li>Follows the app's dark or light look</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/widget.png" alt="Home screen widget" width="280"></td>
+  </tr>
 </table>
 
 ### And there's more
@@ -162,7 +216,7 @@ works offline and shows you what you really listen to.**
   <tr>
     <td width="50%" valign="top">
       <h4>Backup and sync</h4>
-      Sign in with Google to back up your <b>stats, history, playlists and likes</b> and keep them the same on every phone. Your music files are never uploaded.
+      Sign in with <b>Google or an email and password</b> to back up your <b>stats, history, playlists, likes and Studio settings</b> and keep them the same on every phone. Your music files are never uploaded. No account? Save a <b>backup file</b> from Settings instead.
     </td>
     <td width="50%" valign="top">
       <h4>Bring your playlists over</h4>
@@ -172,7 +226,7 @@ works offline and shows you what you really listen to.**
   <tr>
     <td width="50%" valign="top">
       <h4>Import from a link</h4>
-      Paste a link from <b>YouTube, YouTube Music, SoundCloud, Bandcamp or Audiomack</b>. Tunique saves the <b>original audio</b> on your phone, with no conversion. It can split long mixes into separate songs and import whole playlists.
+      Paste a link from <b>YouTube, YouTube Music, SoundCloud, Bandcamp or Audiomack</b>. Tunique saves the <b>original audio</b> on your phone, with no conversion. It can split long mixes into separate songs and import whole playlists. You can also share a link straight to Tunique from YouTube or Spotify.
     </td>
     <td width="50%" valign="top">
       <h4>Lyrics and details, found for you</h4>
@@ -185,8 +239,8 @@ works offline and shows you what you really listen to.**
       Import your Spotify listening history so your stats and history start from day one. Big or private Spotify playlists come in as a CSV file.
     </td>
     <td width="50%" valign="top">
-      <h4>Song lists</h4>
-      Import a plain list of songs, one "Artist - Title" per line, and Tunique finds them all.
+      <h4>Song lists and the song editor</h4>
+      Import a plain list of songs, one "Artist - Title" per line, and Tunique finds them all. After an import, rename, trim, split or join songs whenever you like.
     </td>
   </tr>
   <tr>
@@ -229,7 +283,7 @@ When Settings → About says a new version is out, tap it, download the new APK 
 
 ## Private by design
 
-- **No account needed.** Everything works without signing in, except Friends and backup.
+- **No account needed.** Everything works without signing in, except Friends and cloud backup. When you do sign in, use Google or any email address.
 - **Your music stays on your phone.** Audio files are never uploaded anywhere.
 - **Sharing is off until you turn it on.** Friends only see what you're playing, or your stats, if you switch that on in Settings.
 - **No ads and nothing to pay for.** The app only sends anonymous crash reports and usage counts, so bugs get fixed. Never your songs or what you play.
@@ -245,13 +299,25 @@ Some phones close apps in the background to save battery. Open <b>Settings → K
 <details>
 <summary><b>How do I add a friend?</b></summary>
 <br>
-Sign in with Google first. Then open the <b>Friends</b> tab and share your invite code, or tap <b>Add a friend</b> and type theirs.
+Sign in first (Settings → Sign in, with Google or an email address). Then open the <b>Friends</b> tab and share your invite code, or tap <b>Add a friend</b> and type theirs.
 </details>
 
 <details>
 <summary><b>Where is Wrapped?</b></summary>
 <br>
 Open the <b>Stats</b> tab and tap the sparkle icon at the top.
+</details>
+
+<details>
+<summary><b>How do I set an alarm?</b></summary>
+<br>
+Open <b>Settings → Alarms</b>, or the moon button in Now Playing and then <b>Wake-up alarm</b>. If Android asks, allow Tunique to show notifications and set alarms, so it can ring while the app is closed.
+</details>
+
+<details>
+<summary><b>Where are my mood mixes?</b></summary>
+<br>
+They show up on <b>Home</b> once Tunique has listened to about 30 of your songs. It only does this while the app is open or playing, so give it a little time after adding music.
 </details>
 
 <details>
