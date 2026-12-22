@@ -90,6 +90,7 @@ works offline and shows you what you really listen to.**
         <li>Plays <b>MP3, M4A, Opus, OGG, FLAC, WAV and AAC</b></li>
         <li>Playlists with drag-to-reorder, custom covers and M3U import and export</li>
         <li>Long-press to pick several songs to queue, like, add to a playlist or delete</li>
+        <li><b>Edit details</b>: change the name, artist, album, year or cover of a song</li>
       </ul>
     </td>
   </tr>
@@ -124,7 +125,8 @@ works offline and shows you what you really listen to.**
       <p>Make it sound the way you like.</p>
       <ul>
         <li><b>Equalizer</b> with presets</li>
-        <li>Playback speed, fades between songs and volume leveling</li>
+        <li>A real <b>crossfade</b>: the next song starts while the last one fades out</li>
+        <li><b>Even volume</b> between quiet and loud songs, and playback speed</li>
         <li><b>Sleep timer</b> that fades the music out slowly</li>
       </ul>
     </td>
@@ -216,7 +218,7 @@ works offline and shows you what you really listen to.**
   <tr>
     <td width="50%" valign="top">
       <h4>Backup and sync</h4>
-      Sign in with <b>Google or an email and password</b> to back up your <b>stats, history, playlists, likes and Studio settings</b> and keep them the same on every phone. Your music files are never uploaded. No account? Save a <b>backup file</b> from Settings instead.
+      Sign in with <b>Google or an email and password</b> to back up your <b>stats, history, playlists with their covers, likes, and sound and Studio settings</b> and keep them the same on every phone. Your music files are never uploaded, but on a new phone you can <b>download a playlist's songs again</b>, one by one or all at once. No account? Save a <b>backup file</b> from Settings instead.
     </td>
     <td width="50%" valign="top">
       <h4>Bring your playlists over</h4>
@@ -250,7 +252,7 @@ works offline and shows you what you really listen to.**
     </td>
     <td width="50%" valign="top">
       <h4>Update notices</h4>
-      Settings → About tells you when a new version is out and opens the download page for you.
+      Home and Settings → About tell you when a new version is out and open the download page for you.
     </td>
   </tr>
 </table>
@@ -276,7 +278,7 @@ Works on **Android 8.0 or newer**. You don't need a GitHub account.
 
 ## Update
 
-When Settings → About says a new version is out, tap it, download the new APK and tap **Update**. It installs over the old version and keeps everything.
+When Home or Settings → About says a new version is out, tap it, download the new APK and tap **Update**. It installs over the old version and keeps everything.
 
 > [!IMPORTANT]
 > **Don't uninstall Tunique to update.** Uninstalling deletes your stats, history, likes and playlists from the phone, unless you signed in and backed them up.
@@ -318,6 +320,18 @@ Open <b>Settings → Alarms</b>, or the moon button in Now Playing and then <b>W
 <summary><b>Where are my mood mixes?</b></summary>
 <br>
 They show up on <b>Home</b> once Tunique has listened to about 30 of your songs. It only does this while the app is open or playing, so give it a little time after adding music.
+</details>
+
+<details>
+<summary><b>I have a new phone. How do I get my songs back?</b></summary>
+<br>
+Sign in with the same account. Your playlists come back, and songs that aren't on the new phone say <b>Not on this phone</b>. Open a playlist and tap the download button next to a song, or <b>Download</b> at the top for all of them. Tunique finds them on YouTube by title and artist, so check the list first if you want a certain version.
+</details>
+
+<details>
+<summary><b>How do I delete my account?</b></summary>
+<br>
+Open <b>Settings → Account</b> and choose <b>Delete account</b>. Your online backup and sign-in are removed. The music and stats on your phone stay.
 </details>
 
 <details>
