@@ -90,7 +90,8 @@ works offline and shows you what you really listen to.**
         <li>Plays <b>MP3, M4A, Opus, OGG, FLAC, WAV and AAC</b></li>
         <li>Playlists with drag-to-reorder, custom covers and M3U import and export</li>
         <li>Long-press to pick several songs to queue, like, add to a playlist or delete</li>
-        <li><b>Edit details</b>: change the name, artist, album, year or cover of a song</li>
+        <li><b>Edit details</b>: change the name, artist, album, year or cover of a song, or the album, artist, year and cover of many songs at once</li>
+        <li><b>Find duplicates</b> and keep the best copy, without losing plays, likes or playlists</li>
       </ul>
     </td>
   </tr>
@@ -218,7 +219,7 @@ works offline and shows you what you really listen to.**
   <tr>
     <td width="50%" valign="top">
       <h4>Backup and sync</h4>
-      Sign in with <b>Google or an email and password</b> to back up your <b>stats, history, playlists with their covers, likes, and sound and Studio settings</b> and keep them the same on every phone. Your music files are never uploaded, but on a new phone you can <b>download a playlist's songs again</b>, one by one or all at once. No account? Save a <b>backup file</b> from Settings instead.
+      Sign in with <b>Google or an email and password</b> to back up your <b>stats, history, playlists with their covers, likes, and sound and Studio settings</b> and keep them the same on every phone. Your music files are never uploaded, but on a new phone you can <b>download a playlist's songs again</b>, one by one or all at once, or <b>copy the songs from your other phone</b> over Wi-Fi. No account? Save a <b>backup file</b> from Settings instead.
     </td>
     <td width="50%" valign="top">
       <h4>Bring your playlists over</h4>
@@ -325,7 +326,11 @@ They show up on <b>Home</b> once Tunique has listened to about 30 of your songs.
 <details>
 <summary><b>I have a new phone. How do I get my songs back?</b></summary>
 <br>
-Sign in with the same account. Your playlists come back, and songs that aren't on the new phone say <b>Not on this phone</b>. Open a playlist and tap the download button next to a song, or <b>Download</b> at the top for all of them. Tunique finds them on YouTube by title and artist, so check the list first if you want a certain version.
+Sign in with the same account. Your playlists come back, and songs that aren't on the new phone say <b>Not on this phone</b>.
+
+**If you still have the old phone**, connect both phones to the same Wi-Fi. Open <b>Settings → Send songs to my other phone</b> on the old one and <b>Settings → Get songs from my other phone</b> on the new one. The songs are copied straight across, without using the internet.
+
+**If you don't**, open a playlist and tap the download button next to a song, or <b>Download</b> at the top for all of them. Songs you had downloaded from a link come back as the same version if your old phone backed up with 1.7.0 or newer. Tunique finds the others on YouTube by title and artist, so check the list first if you want a certain version.
 </details>
 
 <details>
