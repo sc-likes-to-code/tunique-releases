@@ -22,6 +22,7 @@ works offline and shows you what you really listen to.**
 
 <br><br>
 
+<a href="#whats-new">What's new</a> &nbsp;•&nbsp;
 <a href="#features">Features</a> &nbsp;•&nbsp;
 <a href="#install">Install</a> &nbsp;•&nbsp;
 <a href="#update">Update</a> &nbsp;•&nbsp;
@@ -47,6 +48,25 @@ works offline and shows you what you really listen to.**
     </td>
   </tr>
 </table>
+
+<br>
+
+## What's new
+
+**Version 1.8.1**
+
+- **Updates inside the app:** tap **Update** on Home. Tunique downloads the new version, checks that it's the real one and opens the installer.
+- **Lyric cards:** share up to 6 lines of a song as an image, in four looks.
+- **App icon shortcuts:** hold the icon for Shuffle all, Liked songs or Search.
+
+**Version 1.8.0**
+
+- **Your own smart playlists:** set the rules, and the playlist keeps itself up to date.
+- **Android Auto:** your library on the car's screen, with voice search.
+- **Blend:** one playlist of the songs you and a friend both love.
+- **Year in Stats, and goals:** your whole year month by month, and milestones to reach.
+
+Notes for every version are on the [releases page](https://github.com/sc-likes-to-code/tunique-releases/releases).
 
 <br>
 
@@ -97,30 +117,48 @@ works offline and shows you what you really listen to.**
   </tr>
   <tr>
     <td width="62%">
+      <h3>Your own smart playlists</h3>
+      <p>Set the rules once, and the playlist fills itself.</p>
+      <ul>
+        <li>For example <b>liked songs by two artists that you haven't played in 60 days</b></li>
+        <li>Rules for liked, artist, genre, title, year, length, when a song was added, and when and how often you played it</li>
+        <li>Match <b>all</b> rules or <b>any</b> of them, then choose the order and how many songs</li>
+        <li>See how many songs fit while you make it</li>
+        <li>Ready-made ones too: Recently added, Most played, Not played lately and Liked</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/smart-playlist.png" alt="Making a smart playlist with three rules" width="250"></td>
+  </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/stats.png" alt="Stats for a whole year" width="185"> <img src="images/goals.png" alt="Streaks, goals and the listening heatmap" width="185"></td>
+    <td width="62%">
       <h3>Stats and history</h3>
       <p>See what you really listen to, by day, week, month or year.</p>
       <ul>
         <li>Hours listened, plays, <b>top songs and top artists</b></li>
+        <li>A <b>Year</b> view with a bar for each month and your top 10</li>
+        <li><b>Goals</b> such as 100 hours, 500 plays of one song or 30 days in a row, with the day you reached them</li>
         <li>A listening heatmap and day streaks</li>
         <li>Full listening history, kept until <i>you</i> delete it</li>
         <li>A song counts after <b>30 seconds or half its length</b>, whichever comes first</li>
       </ul>
     </td>
-    <td width="38%" align="center"><img src="images/stats.png" alt="Stats screen" width="250"></td>
   </tr>
   <tr>
-    <td width="38%" align="center"><img src="images/lyrics.png" alt="Lyrics screen" width="250"></td>
     <td width="62%">
       <h3>Lyrics</h3>
       <p>Sing along, line by line.</p>
       <ul>
-        <li>Reads lyrics saved in your songs and from <code>.lrc</code> files</li>
+        <li>Reads lyrics saved in your songs and from <code>.lrc</code> files, and finds synced ones on LRCLIB when a song has none</li>
         <li><b>Synced lyrics</b> follow the music. Tap a line to jump to it</li>
         <li>Paste or edit lyrics for any song</li>
+        <li><b>Lyric cards</b>: pick up to 6 lines and a look, and share them as an image</li>
       </ul>
     </td>
+    <td width="38%" align="center"><img src="images/lyrics.png" alt="Lyrics screen" width="185"> <img src="images/lyric-card.png" alt="A lyric card ready to share" width="185"></td>
   </tr>
   <tr>
+    <td width="38%" align="center"><img src="images/sound.png" alt="Sound screen" width="250"></td>
     <td width="62%">
       <h3>Sound</h3>
       <p>Make it sound the way you like.</p>
@@ -131,10 +169,8 @@ works offline and shows you what you really listen to.**
         <li><b>Sleep timer</b> that fades the music out slowly</li>
       </ul>
     </td>
-    <td width="38%" align="center"><img src="images/sound.png" alt="Sound screen" width="250"></td>
   </tr>
   <tr>
-    <td width="38%" align="center"><img src="images/friends.png" alt="Friends tab" width="185"> <img src="images/friend.png" alt="A friend's page comparing stats" width="185"></td>
     <td width="62%">
       <h3>Friends</h3>
       <p>Music is better together, and your privacy stays yours.</p>
@@ -144,6 +180,21 @@ works offline and shows you what you really listen to.**
         <li><b>Compare stats</b> for the week or month, with their top songs and artists</li>
         <li>Open the <b>playlists they share</b>, matched to the songs on your phone, and see which ones you're missing</li>
         <li>Nothing is shared until you turn it on</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/friends.png" alt="Friends tab" width="185"> <img src="images/friend.png" alt="A friend's page comparing stats" width="185"></td>
+  </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/blend.png" alt="A blend of two friends' favourites" width="250"></td>
+    <td width="62%">
+      <h3>Blend</h3>
+      <p>One playlist for the two of you.</p>
+      <ul>
+        <li>Made from <b>both your most played songs</b>, starting with the ones you both love</li>
+        <li>Shows whose favourite each song is</li>
+        <li>Changes as you two listen. Play it, or save a copy as your own playlist</li>
+        <li>Download the songs you don't have yet</li>
+        <li>Off by default. You both turn it on, on each other's page in Friends</li>
       </ul>
     </td>
   </tr>
@@ -238,22 +289,12 @@ works offline and shows you what you really listen to.**
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Your own smart playlists</h4>
-      Set rules like <b>"liked, by this artist, not played in 60 days"</b> and the playlist keeps itself up to date.
-    </td>
-    <td width="50%" valign="top">
       <h4>Android Auto</h4>
-      Browse and play your playlists, artists and albums on your <b>car's screen</b>, or ask by voice. <b>Settings → Android Auto</b> shows the one-time setup.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Blend with a friend</h4>
-      One playlist of the songs <b>you both love</b>. Turn on Blend on both phones, on your friend's page in Friends.
+      Browse and play your playlists, artists and albums on your <b>car's screen</b>, or ask for a song, artist or playlist <b>by voice</b>. <b>Settings → Android Auto</b> shows the one-time setup.
     </td>
     <td width="50%" valign="top">
-      <h4>Goals</h4>
-      Milestones such as <b>100 hours</b>, <b>500 plays of one song</b> or <b>30 days in a row</b>, with the day you reached them.
+      <h4>App icon shortcuts</h4>
+      Hold the Tunique icon on your home screen for <b>Shuffle all</b>, <b>Liked songs</b> or <b>Search</b>.
     </td>
   </tr>
   <tr>
@@ -272,8 +313,8 @@ works offline and shows you what you really listen to.**
       A clean Material 3 design in amber. Pick dark or light in Settings.
     </td>
     <td width="50%" valign="top">
-      <h4>Update notices</h4>
-      Home and Settings → About tell you when a new version is out and open the download page for you.
+      <h4>Updates inside the app</h4>
+      When a new version is out, tap <b>Update</b> on Home. Tunique downloads it, checks it and opens the installer.
     </td>
   </tr>
 </table>
@@ -299,7 +340,9 @@ Works on **Android 8.0 or newer**. You don't need a GitHub account.
 
 ## Update
 
-When Home or Settings → About says a new version is out, tap it, download the new APK and tap **Update**. It installs over the old version and keeps everything.
+When Home or Settings → About says a new version is out, tap **Update**. Tunique downloads it, checks it, and Android asks you to confirm. The first time, allow Tunique to install apps. It installs over the old version and keeps everything.
+
+On version 1.8.0 or older, download the new APK as described above and open it.
 
 > [!IMPORTANT]
 > **Don't uninstall Tunique to update.** Uninstalling deletes your stats, history, likes and playlists from the phone, unless you signed in and backed them up.
@@ -323,6 +366,18 @@ Some phones close apps in the background to save battery. Open <b>Settings → K
 <summary><b>How do I add a friend?</b></summary>
 <br>
 Sign in first (Settings → Sign in, with Google or an email address). Then open the <b>Friends</b> tab and share your invite code, or tap <b>Add a friend</b> and type theirs.
+</details>
+
+<details>
+<summary><b>Tunique doesn't show up in my car</b></summary>
+<br>
+Android Auto hides apps that aren't from the Play Store until you allow them once. Open <b>Settings → Android Auto</b> in Tunique and follow the steps to turn on <b>Unknown sources</b>.
+</details>
+
+<details>
+<summary><b>How do I share lyrics?</b></summary>
+<br>
+Open a song's lyrics and tap the share icon, or hold a line. Pick up to 6 lines, choose a look and tap <b>Share image</b>.
 </details>
 
 <details>
@@ -362,7 +417,7 @@ Open <b>Settings → Account</b> and choose <b>Delete account</b>. Your online b
 <details>
 <summary><b>Which version do I have?</b></summary>
 <br>
-Open <b>Settings → About</b>. It also tells you when a newer version is out.
+Open <b>Settings → About</b>. When a newer version is out, tap it there to update.
 </details>
 
 <details>
