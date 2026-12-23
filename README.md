@@ -98,7 +98,7 @@ works offline and shows you what you really listen to.**
   <tr>
     <td width="62%">
       <h3>Stats and history</h3>
-      <p>See what you really listen to, by day, week or month.</p>
+      <p>See what you really listen to, by day, week, month or year.</p>
       <ul>
         <li>Hours listened, plays, <b>top songs and top artists</b></li>
         <li>A listening heatmap and day streaks</li>
@@ -238,6 +238,26 @@ works offline and shows you what you really listen to.**
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>Your own smart playlists</h4>
+      Set rules like <b>"liked, by this artist, not played in 60 days"</b> and the playlist keeps itself up to date.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Android Auto</h4>
+      Browse and play your playlists, artists and albums on your <b>car's screen</b>, or ask by voice. <b>Settings → Android Auto</b> shows the one-time setup.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Blend with a friend</h4>
+      One playlist of the songs <b>you both love</b>. Turn on Blend on both phones, on your friend's page in Friends.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Goals</h4>
+      Milestones such as <b>100 hours</b>, <b>500 plays of one song</b> or <b>30 days in a row</b>, with the day you reached them.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>Your Spotify history</h4>
       Import your Spotify listening history so your stats and history start from day one. Big or private Spotify playlists come in as a CSV file.
     </td>
@@ -288,7 +308,7 @@ When Home or Settings → About says a new version is out, tap it, download the 
 
 - **No account needed.** Everything works without signing in, except Friends and cloud backup. When you do sign in, use Google or any email address.
 - **Your music stays on your phone.** Audio files are never uploaded anywhere.
-- **Sharing is off until you turn it on.** Friends only see what you're playing, or your stats, if you switch that on in Settings.
+- **Sharing is off until you turn it on.** Friends only see what you're playing, your stats, or your most played songs (for Blend) if you switch that on.
 - **No ads and nothing to pay for.** The app only sends anonymous crash reports and usage counts, so bugs get fixed. Never your songs or what you play.
 
 ## Questions
