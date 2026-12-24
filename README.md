@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: Home, Now Playing and Library" width="100%">
+<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: Home, the player while a cover is swiped, and gold medals for goals" width="100%">
 
 <br><br>
 
@@ -21,6 +21,10 @@ works offline and shows you what you really listen to.**
 </a>
 
 <br><br>
+
+<b><a href="https://shourjya.me/tunique">See it move on shourjya.me/tunique</a></b>
+
+<br>
 
 <a href="#whats-new">What's new</a> &nbsp;•&nbsp;
 <a href="#features">Features</a> &nbsp;•&nbsp;
@@ -53,6 +57,14 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.11.0**
+
+- **Tunique moves with your music:** the cover turns in 3D as you swipe or tilt your phone, the background flows with the beat, and the seek bar ripples.
+- **Swipe a song to the right** to add it to the queue.
+- **Goals are gold medals.** Tap one, and turn it to read the back.
+- **Covers fly into their page**, mood mixes move the way they sound, and a ring pulses around friends who are listening now.
+- Prefer it still? **Settings → Motion → Calm**.
+
 **Version 1.10.1**
 
 - **An easier start:** Tunique asks where your music is and helps you bring it in.
@@ -72,12 +84,6 @@ works offline and shows you what you really listen to.**
 
 - **A new Now Playing** in the colours of the cover. Swipe the cover to change songs, and pull the player up and down.
 - **Lyrics inside the player:** the line being sung is always in view.
-
-**Version 1.8.1**
-
-- **Updates inside the app:** tap **Update** on Home. Tunique downloads the new version, checks that it's the real one and opens the installer.
-- **Lyric cards:** share up to 6 lines of a song as an image, in four looks.
-- **App icon shortcuts:** hold the icon for Shuffle all, Liked songs or Search.
 
 Notes for every version are on the [releases page](https://github.com/sc-likes-to-code/tunique-releases/releases).
 
@@ -104,7 +110,8 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
       <h3>Now Playing</h3>
       <p>In the colours of the cover, with every control within reach of your thumb.</p>
       <ul>
-        <li><b>Swipe the cover</b> to change songs, and <b>pull the player</b> up from the bar or down to close it</li>
+        <li><b>Swipe the cover</b> to change songs. It turns in 3D, and the colours follow</li>
+        <li><b>Pull the player</b> up from the bar or down to close it</li>
         <li>The <b>line being sung</b> shows right in the player</li>
         <li>Mark your <b>favourite moment</b> of a song with one tap, then play all of them back to back in <b>Best bits</b></li>
         <li><b>Gapless</b> playback, shuffle, repeat, and a queue you can reorder and swipe songs out of</li>
@@ -113,7 +120,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
         <li>Keeps playing in the background, with <b>lock-screen, Bluetooth and headset</b> controls, pauses for calls, and remembers your place after a restart</li>
       </ul>
     </td>
-    <td width="38%" align="center"><img src="images/now-playing.png" alt="Now Playing screen in the colours of the cover" width="185"> <img src="images/player-menu.png" alt="More for a song: sleep timer, sound, Studio and more" width="185"></td>
+    <td width="38%" align="center"><img src="images/now-playing.png" alt="Now Playing screen in the colours of the cover" width="185"> <img src="images/player-turn.png" alt="The cover turning in 3D while it is swiped to the next song" width="185"></td>
   </tr>
   <tr>
     <td width="38%" align="center"><img src="images/library.png" alt="Library screen with letters along the edge" width="250"></td>
@@ -125,6 +132,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
         <li><b>A to Z</b>: drag along the letters at the edge to jump through a long list</li>
         <li>Plays <b>MP3, M4A, Opus, OGG, FLAC, WAV and AAC</b></li>
         <li>Playlists with drag-to-reorder, custom covers and M3U import and export</li>
+        <li><b>Swipe a song to the right</b> to add it to the queue</li>
         <li>Long-press to pick several songs to queue, like, add to a playlist or delete</li>
         <li><b>Edit details</b>: change the name, artist, album, year or cover of a song, or the album, artist, year and cover of many songs at once</li>
         <li><b>Find duplicates</b> and keep the best copy, without losing plays, likes or playlists</li>
@@ -171,14 +179,14 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
     <td width="38%" align="center"><img src="images/smart-playlist.png" alt="Making a smart playlist with three rules" width="250"></td>
   </tr>
   <tr>
-    <td width="38%" align="center"><img src="images/stats.png" alt="Stats for a whole year" width="185"> <img src="images/goals.png" alt="Streaks, goals and the listening heatmap" width="185"></td>
+    <td width="38%" align="center"><img src="images/stats.png" alt="Stats for a whole year" width="185"> <img src="images/medals.png" alt="Goals as gold medals" width="185"></td>
     <td width="62%">
       <h3>Stats and history</h3>
       <p>See what you really listen to, by day, week, month or year.</p>
       <ul>
         <li>Hours listened, plays, <b>top songs and top artists</b></li>
         <li>A <b>Year</b> view with a bar for each month and your top 10</li>
-        <li><b>Goals</b> such as 100 hours, 500 plays of one song or 30 days in a row, with the day you reached them</li>
+        <li><b>Gold medals</b> for goals such as 100 hours, 500 plays of one song or 30 days in a row. Turn one to see the day you reached it</li>
         <li>A listening heatmap and day streaks</li>
         <li>Full listening history, kept until <i>you</i> delete it</li>
         <li>A song counts after <b>30 seconds or half its length</b>, whichever comes first</li>
@@ -352,7 +360,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
   <tr>
     <td width="50%" valign="top">
       <h4>Dark and light</h4>
-      A clean Material 3 design in amber. Pick dark or light in Settings. Works with large text and on its side, and respects "reduce motion".
+      A clean Material 3 design in amber. Pick dark or light in Settings. Works with large text and on its side, with <b>Motion</b> set to Full or Calm.
     </td>
     <td width="50%" valign="top">
       <h4>Updates inside the app</h4>
@@ -366,6 +374,10 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
 ## Install
 
 Works on **Android 8.0 or newer**. You don't need a GitHub account.
+
+**The easy way:** open **[shourjya.me/tunique](https://shourjya.me/tunique)** on your phone and tap **Download**. The page picks the right file and shows each step.
+
+**Or from here:**
 
 **1. Download the app.** On your phone, open the **[latest release](https://github.com/sc-likes-to-code/tunique-releases/releases/latest)** and scroll to **Assets**.
 
