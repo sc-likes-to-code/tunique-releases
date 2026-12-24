@@ -1,0 +1,19 @@
+Copyright (c) 2026 Shourjya Chakraborty. All rights reserved.
+
+You may download, install and use the Tunique app for free, for personal,
+non-commercial use, and share the link to its official download page.
+
+Without written permission from the copyright holder, you may not:
+
+- copy, change, publish, sell or redistribute the app or its source code;
+- use the name Tunique, its logo or its artwork for another product.
+
+These limits don't apply to the open-source software inside Tunique, such as
+FFmpeg, yt-dlp, QuickJS and Python. Each part keeps its own licence, which you
+can read in the app under Settings > Licences. Nothing here takes away a right
+those licences give you, including the right under the LGPL to replace FFmpeg
+and to reverse engineer the app for debugging such a change.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE COPYRIGHT HOLDER
+IS NOT LIABLE FOR ANY CLAIM OR DAMAGE ARISING FROM ITS USE, AS FAR AS THE LAW
+ALLOWS.

@@ -53,6 +53,13 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.10.1**
+
+- **An easier start:** Tunique asks where your music is and helps you bring it in.
+- **Watch how it works:** a 40 second video in the app shows the main things.
+- **Smaller:** almost every phone now downloads 44 MB instead of 72 MB.
+- **Share Tunique** with a friend from Settings.
+
 **Version 1.10.0**
 
 - **Search finds more:** playlists, genres and even words in the lyrics, from Home too.
@@ -71,13 +78,6 @@ works offline and shows you what you really listen to.**
 - **Updates inside the app:** tap **Update** on Home. Tunique downloads the new version, checks that it's the real one and opens the installer.
 - **Lyric cards:** share up to 6 lines of a song as an image, in four looks.
 - **App icon shortcuts:** hold the icon for Shuffle all, Liked songs or Search.
-
-**Version 1.8.0**
-
-- **Your own smart playlists:** set the rules, and the playlist keeps itself up to date.
-- **Android Auto:** your library on the car's screen, with voice search.
-- **Blend:** one playlist of the songs you and a friend both love.
-- **Year in Stats, and goals:** your whole year month by month, and milestones to reach.
 
 Notes for every version are on the [releases page](https://github.com/sc-likes-to-code/tunique-releases/releases).
 
@@ -378,7 +378,7 @@ Works on **Android 8.0 or newer**. You don't need a GitHub account.
 
 **3. Get past Play Protect.** If Google Play Protect says it doesn't recognise the app, tap **More details → Install anyway**. That only means the app isn't from the Play Store.
 
-**4. Open Tunique** and allow access to your music. It finds your songs by itself.
+**4. Open Tunique** and choose where your music is. Songs on your phone are found by themselves, and a short video shows how everything works.
 
 ## Update
 
@@ -395,6 +395,10 @@ On version 1.8.0 or older, download the new APK as described above and open it.
 - **Your music stays on your phone.** Audio files are never uploaded anywhere.
 - **Sharing is off until you turn it on.** Friends only see what you're playing, your stats, or your most played songs (for Blend) if you switch that on.
 - **No ads and nothing to pay for.** The app only sends anonymous crash reports and usage counts, so bugs get fixed. Never your songs or what you play.
+
+## Licence
+
+Tunique is **free for personal use**. All rights reserved, see [LICENSE](LICENSE). The open source software it uses is listed in the app under **Settings → About → Licences**, and every release comes with `ffmpeg-build.sh`, the script that builds the FFmpeg inside it.
 
 ## Questions
 
@@ -487,6 +491,7 @@ Install Tunique only from this page. Every release here is signed with the same 
 <img src="images/icon.png" alt="" width="40">
 
 <sub>Made for people who still own their music.</sub><br>
-<sub>Only download audio you have the right to keep.</sub>
+<sub>Only download audio you have the right to keep.</sub><br>
+<sub>© 2026 Shourjya Chakraborty. All rights reserved.</sub>
 
 </div>
