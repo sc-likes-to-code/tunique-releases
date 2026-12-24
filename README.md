@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: Stats, Now Playing and Library" width="100%">
+<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: Home, Now Playing and Library" width="100%">
 
 <br><br>
 
@@ -53,6 +53,19 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.10.0**
+
+- **Search finds more:** playlists, genres and even words in the lyrics, from Home too.
+- **A to Z:** drag along the letters at the edge to jump through a long list.
+- **A new Home:** your most played songs are one tap away, with mixes for the time of day.
+- **Large covers** on album, artist and playlist pages.
+- **Friends first:** who is listening right now is at the top of the Friends tab.
+
+**Version 1.9.0**
+
+- **A new Now Playing** in the colours of the cover. Swipe the cover to change songs, and pull the player up and down.
+- **Lyrics inside the player:** the line being sung is always in view.
+
 **Version 1.8.1**
 
 - **Updates inside the app:** tap **Update** on Home. Tunique downloads the new version, checks that it's the real one and opens the installer.
@@ -77,41 +90,69 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
     <td width="38%" align="center"><img src="images/home.png" alt="Home screen" width="250"></td>
     <td width="62%">
       <h3>Home</h3>
-      <p>Open the app and press play. Home picks up where you left off.</p>
+      <p>Open the app and press play.</p>
       <ul>
-        <li><b>Shuffle all</b> and <b>Liked songs</b> one tap away</li>
-        <li><b>Today's top 3</b> and how long you've listened today</li>
-        <li><b>Recently played</b> and <b>smart playlists</b> that fill themselves</li>
+        <li><b>Shuffle all</b>, <b>Liked songs</b> and the songs you <b>play most lately</b>, one tap away</li>
+        <li>Picks up where you left off</li>
+        <li><b>Mood mixes that suit the time of day</b>, brighter in the morning and calmer at night</li>
+        <li><b>Today's top 3</b>, recently played songs, playlists and albums</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="62%">
       <h3>Now Playing</h3>
-      <p>Big cover art and every control within reach of your thumb.</p>
+      <p>In the colours of the cover, with every control within reach of your thumb.</p>
       <ul>
-        <li><b>Gapless</b> playback, shuffle, repeat and a queue you can reorder</li>
-        <li>Skip back or ahead 10 seconds, and play and pause fade in and out gently</li>
-        <li>Mark your <b>favourite moment</b> of a song, then play all of them back to back in <b>Best bits</b></li>
-        <li>Keeps playing in the background, with <b>lock-screen, Bluetooth and headset</b> controls</li>
-        <li>Pauses for calls, and remembers your queue and position after a restart</li>
+        <li><b>Swipe the cover</b> to change songs, and <b>pull the player</b> up from the bar or down to close it</li>
+        <li>The <b>line being sung</b> shows right in the player</li>
+        <li>Mark your <b>favourite moment</b> of a song with one tap, then play all of them back to back in <b>Best bits</b></li>
+        <li><b>Gapless</b> playback, shuffle, repeat, and a queue you can reorder and swipe songs out of</li>
+        <li>Skip back or ahead 10 seconds. Play and pause fade in and out gently</li>
+        <li>Sleep timer, sound and speed, Studio, and the artist and album are under <b>More</b></li>
+        <li>Keeps playing in the background, with <b>lock-screen, Bluetooth and headset</b> controls, pauses for calls, and remembers your place after a restart</li>
       </ul>
     </td>
-    <td width="38%" align="center"><img src="images/now-playing.png" alt="Now Playing screen" width="250"></td>
+    <td width="38%" align="center"><img src="images/now-playing.png" alt="Now Playing screen in the colours of the cover" width="185"> <img src="images/player-menu.png" alt="More for a song: sleep timer, sound, Studio and more" width="185"></td>
   </tr>
   <tr>
-    <td width="38%" align="center"><img src="images/library.png" alt="Library screen" width="250"></td>
+    <td width="38%" align="center"><img src="images/library.png" alt="Library screen with letters along the edge" width="250"></td>
     <td width="62%">
       <h3>Library</h3>
       <p>Finds the songs on your phone by itself and stays smooth with thousands of them.</p>
       <ul>
-        <li>Songs, playlists, artists, albums, genres and folders</li>
-        <li><b>Instant search</b> and liked songs</li>
+        <li>Songs, playlists, artists and albums, with liked songs, genres and folders under More</li>
+        <li><b>A to Z</b>: drag along the letters at the edge to jump through a long list</li>
         <li>Plays <b>MP3, M4A, Opus, OGG, FLAC, WAV and AAC</b></li>
         <li>Playlists with drag-to-reorder, custom covers and M3U import and export</li>
         <li>Long-press to pick several songs to queue, like, add to a playlist or delete</li>
         <li><b>Edit details</b>: change the name, artist, album, year or cover of a song, or the album, artist, year and cover of many songs at once</li>
         <li><b>Find duplicates</b> and keep the best copy, without losing plays, likes or playlists</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="62%">
+      <h3>Search</h3>
+      <p>Only remember a line of the song? That is enough.</p>
+      <ul>
+        <li>Finds songs, artists, albums, <b>playlists, genres and words in the lyrics</b></li>
+        <li>Shows the matching line, and plays the song when you tap it</li>
+        <li>Opens from Home and Library, with filters for each kind of result</li>
+        <li>Remembers your last searches, only on this phone</li>
+      </ul>
+    </td>
+    <td width="38%" align="center"><img src="images/search.png" alt="Search results, with a matching line of lyrics" width="250"></td>
+  </tr>
+  <tr>
+    <td width="38%" align="center"><img src="images/artist.png" alt="An artist page with a large cover" width="250"></td>
+    <td width="62%">
+      <h3>Album, artist and playlist pages</h3>
+      <p>A page for each, dressed in its own cover.</p>
+      <ul>
+        <li>A <b>large cover</b> over its own colours, which shrinks as you scroll</li>
+        <li>The number of songs and how long they last</li>
+        <li>Play or shuffle everything with one tap</li>
       </ul>
     </td>
   </tr>
@@ -147,10 +188,11 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
   <tr>
     <td width="62%">
       <h3>Lyrics</h3>
-      <p>Sing along, line by line.</p>
+      <p>Sing along, line by line, right in the player.</p>
       <ul>
         <li>Reads lyrics saved in your songs and from <code>.lrc</code> files, and finds synced ones on LRCLIB when a song has none</li>
-        <li><b>Synced lyrics</b> follow the music. Tap a line to jump to it</li>
+        <li><b>Synced lyrics</b> follow the music. Tap a line to jump to it, or scroll freely and go back with one tap</li>
+        <li>The screen stays on while they are open</li>
         <li>Paste or edit lyrics for any song</li>
         <li><b>Lyric cards</b>: pick up to 6 lines and a look, and share them as an image</li>
       </ul>
@@ -176,7 +218,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
       <p>Music is better together, and your privacy stays yours.</p>
       <ul>
         <li>Add friends with an <b>invite code</b>, no searching or usernames</li>
-        <li>See what they're <b>listening to right now</b></li>
+        <li>See what they're <b>listening to right now</b>. Whoever is listening comes first</li>
         <li><b>Compare stats</b> for the week or month, with their top songs and artists</li>
         <li>Open the <b>playlists they share</b>, matched to the songs on your phone, and see which ones you're missing</li>
         <li>Nothing is shared until you turn it on</li>
@@ -310,7 +352,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
   <tr>
     <td width="50%" valign="top">
       <h4>Dark and light</h4>
-      A clean Material 3 design in amber. Pick dark or light in Settings.
+      A clean Material 3 design in amber. Pick dark or light in Settings. Works with large text and on its side, and respects "reduce motion".
     </td>
     <td width="50%" valign="top">
       <h4>Updates inside the app</h4>
@@ -377,7 +419,7 @@ Android Auto hides apps that aren't from the Play Store until you allow them onc
 <details>
 <summary><b>How do I share lyrics?</b></summary>
 <br>
-Open a song's lyrics and tap the share icon, or hold a line. Pick up to 6 lines, choose a look and tap <b>Share image</b>.
+In Now Playing, tap the line of lyrics at the bottom. Then tap the share icon, or hold a line. Pick up to 6 lines, choose a look and tap <b>Share image</b>.
 </details>
 
 <details>
@@ -389,7 +431,7 @@ Open the <b>Stats</b> tab and tap the sparkle icon at the top.
 <details>
 <summary><b>How do I set an alarm?</b></summary>
 <br>
-Open <b>Settings → Alarms</b>, or the moon button in Now Playing and then <b>Wake-up alarm</b>. If Android asks, allow Tunique to show notifications and set alarms, so it can ring while the app is closed.
+Open <b>Settings → Alarms</b>, or in Now Playing tap <b>⋮ → Sleep timer → Wake-up alarm</b>. If Android asks, allow Tunique to show notifications and set alarms, so it can ring while the app is closed.
 </details>
 
 <details>
