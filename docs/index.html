@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+  // The page's own address. Its files are kept elsewhere.
+  if (location.hostname.endsWith('github.io')) location.replace('https://shourjya.me/tunique' + location.hash);
+</script>
+<base href="/tunique/">
+<title>Tunique: all your music, no ads, works offline</title>
+<meta name="description" content="A free music player for Android. Live lyrics, mood mixes, friends, stats and your own Wrapped. No ads, no subscription.">
+<link rel="canonical" href="https://shourjya.me/tunique">
+<meta name="theme-color" content="#3f1d55">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tunique: all your music, no ads">
+<meta property="og:description" content="A free music player for Android. Live lyrics, mood mixes, friends and your own Wrapped.">
+<meta property="og:url" content="https://shourjya.me/tunique">
+<meta property="og:image" content="https://shourjya.me/tunique/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="font/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-mood="chill">
+<div class="flow" aria-hidden="true"><i></i><i></i></div>
+<a class="skip" href="#install">Skip to installing</a>
+
+<div class="bar-note" id="inapp" hidden>
+  <p>This app can't download files. Open the page in Chrome first.</p>
+  <a class="button small" id="open-chrome" href="#">Open in Chrome</a>
+</div>
+
+<header class="top">
+  <a class="brand" href="#top"><canvas id="logo" width="96" height="96" aria-hidden="true"></canvas>Tunique</a>
+  <button class="plain" data-share>Send to a friend</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="pitch">
+    <h1 aria-label="All your music. No ads. Works offline."><span aria-hidden="true">All your music.</span><span aria-hidden="true">No ads.</span><span aria-hidden="true">Works offline.</span></h1>
+    <p class="lead">Tunique is a free music player for Android that plays the songs you own, with live lyrics, mood mixes and friends.</p>
+    <div class="get">
+      <a class="button" data-download href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 5-5m-5 5-5-5M4 20h16"/></svg><span data-download-label>Download for Android</span></a>
+      <p class="fine" data-download-note>Free, <span data-size>44 MB</span>, Android 8 or newer</p>
+    </div>
+    <figure class="qr"><img src="img/qr.svg" alt="QR code of shourjya.me/tunique" width="112" height="112"><figcaption>On a computer? Scan this with your phone's camera.</figcaption></figure>
+  </div>
+
+  <div class="player" aria-label="Tunique's player">
+    <div class="crate covers" id="covers" tabindex="0" role="group" aria-label="Covers. Swipe, or use the arrow keys, to change the mood of the tune."></div>
+    <div class="now">
+      <div><h2 id="mood-name" aria-live="polite">Chill</h2><p>The Tunique tune</p></div>
+      <button class="icon heart" id="like" aria-pressed="false" aria-label="Like"><canvas width="132" height="132" aria-hidden="true"></canvas><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5.5 15.6 3 12.3 3 8.9 3 6.3 5 4.4 7.5 4.4c1.8 0 3.5 1 4.5 2.6 1-1.6 2.7-2.6 4.5-2.6C19 4.4 21 6.3 21 8.9c0 3.4-2.5 6.700-9 11.600z"/></svg></button>
+    </div>
+    <div class="seek"><canvas id="wave" aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="64" step="0.1" value="0" aria-label="Position in the tune"></div>
+    <div class="times"><span id="time">0:00</span><span id="length">0:49</span></div>
+    <div class="controls">
+      <button class="icon" id="prev" aria-label="Previous mood"><svg viewBox="0 0 24 24" class="solid" aria-hidden="true"><path d="M5 5h2v14H5zM20 5v14L9 12z"/></svg></button>
+      <button class="play" data-play aria-label="Play"><svg viewBox="0 0 24 24" class="solid" aria-hidden="true"><path class="p" d="M8 5v14l11-7z"/><path class="s" d="M6.500 5h4v14h-4zM13.500 5h4v14h-4z"/></svg></button>
+      <button class="icon" id="next" aria-label="Next mood"><svg viewBox="0 0 24 24" class="solid" aria-hidden="true"><path d="M17 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    </div>
+    <p class="hint" id="hint">Press play, then swipe the cover. The tune changes with it.</p>
+  </div>
+</section>
+
+<section class="lyrics" id="lyrics">
+  <div class="words">
+    <h2>Lyrics that keep up</h2>
+    <p>Tunique finds lyrics for your songs and follows them line by line. Tap a line and the song jumps there. Try it here.</p>
+  </div>
+  <div class="lines" id="lines"></div>
+</section>
+
+<section class="moods" id="moods">
+  <div class="words">
+    <h2>It knows how your songs feel</h2>
+    <p>Tunique listens to the music on your phone and sorts it into five mixes. It all happens on the phone. Here is one tune in all five.</p>
+  </div>
+  <div class="mood-row" id="mood-row"></div>
+</section>
+
+<section class="studio" id="studio">
+  <div class="words">
+    <h2>Sing it in your key</h2>
+    <p>Too high for you? Move the key of any song, slow it down, and loop the part you want to learn.</p>
+  </div>
+  <div class="dials">
+    <label for="key">Key <output id="key-out">as recorded</output></label>
+    <input id="key" type="range" min="-6" max="6" step="1" value="0">
+    <label for="speed">Speed <output id="speed-out">1×</output></label>
+    <input id="speed" type="range" min="0.5" max="1.5" step="0.05" value="1">
+    <button class="plain" id="undo" hidden>Back to how it was</button>
+  </div>
+</section>
+
+<section class="friends" id="friends">
+  <div class="blend" id="blend" aria-hidden="true"></div>
+  <div class="words">
+    <h2>See what your friends are playing</h2>
+    <p>Add a friend with a code. You see each other's songs live, and Blend turns what you both love into one playlist. Nothing is shared until you turn it on.</p>
+    <p class="live"><i aria-hidden="true">M</i><b>Maya<span>is playing Morning Rain by Oakwell</span></b></p>
+  </div>
+</section>
+
+<section class="wrapped" id="wrapped">
+  <div class="words">
+    <h2 id="wrapped-title">Your 2027 Wrapped starts on 1 January</h2>
+    <p>Tunique counts every minute from the day you install it. How long do you listen on a normal day?</p>
+    <label for="minutes"><output id="minutes-out">45 minutes</output></label>
+    <input id="minutes" type="range" min="5" max="240" step="5" value="45">
+  </div>
+  <div class="card" id="card">
+    <p>In <span id="wrapped-year">2027</span> you would listen for</p>
+    <strong id="total">16,425</strong>
+    <p>minutes. That is <b id="days">11 days</b> of music, or about <b id="songs">4,800 songs</b>.</p>
+    <canvas id="year" aria-hidden="true"></canvas>
+    <p class="fine">At the end of the year, Tunique shows you the real number, your top songs and your top artists.</p>
+  </div>
+</section>
+
+<section class="inside" id="inside">
+  <div class="words">
+    <h2>Flip through the app</h2>
+    <p id="screen-text" aria-live="polite">Home. Your most played songs and the right mix for the time of day.</p>
+  </div>
+  <div class="crate screens" id="screens" tabindex="0" role="group" aria-label="Pictures of the app. Swipe, or use the arrow keys."></div>
+  <ul class="more">
+    <li><b>Smart playlists</b> that fill themselves from your rules</li>
+    <li><b>Alarms</b> that wake you with your own songs</li>
+    <li><b>Sleep timer</b> that fades out, with rain or waves under the music</li>
+    <li><b>Equalizer, crossfade</b> and even volume between songs</li>
+    <li><b>Android Auto</b> with voice search</li>
+    <li><b>Home screen widget</b> with the cover and controls</li>
+    <li><b>Backup</b> of your playlists, likes and stats, if you want it</li>
+    <li><b>Updates</b> inside the app, one tap when a new version is out</li>
+  </ul>
+</section>
+
+<section class="install" id="install">
+  <div class="words">
+    <h2>Install it in a minute</h2>
+    <p>Tunique isn't in the Play Store, so Android checks with you first. It does that for every app from a website.</p>
+  </div>
+  <ol class="steps">
+    <li>
+      <div class="phone"><div class="sheet"><b>Tunique.apk</b><p>Download complete</p><span class="do">Open</span></div></div>
+      <h3>Download and open</h3>
+      <p>Tap Download. If Chrome warns you about the file, choose <b>Download anyway</b>. When it is done, tap <b>Open</b>.</p>
+    </li>
+    <li>
+      <div class="phone"><div class="sheet"><b>Install unknown apps</b><p class="switch">Allow from this source <i></i></p></div></div>
+      <h3>Allow it once</h3>
+      <p>Android opens its settings. Turn on <b>Allow from this source</b>, then go back.</p>
+    </li>
+    <li>
+      <div class="phone"><div class="sheet"><b>Tunique</b><p>Do you want to install this app?</p><span class="do">Install</span></div></div>
+      <h3>Install</h3>
+      <p>Tap <b>Install</b>. If Play Protect steps in, tap <b>More details</b>, then <b>Install anyway</b>.</p>
+    </li>
+  </ol>
+  <div class="get">
+    <a class="button" data-download href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 5-5m-5 5-5-5M4 20h16"/></svg><span data-download-label>Download for Android</span></a>
+    <p class="fine">If your phone says the app isn't compatible, use <a data-download-all href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest">the version for every phone</a>. It is twice as big.</p>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <h2>Questions</h2>
+  <details><summary>Is it safe?</summary><p>Download Tunique only from this page. Every version is signed with the same key, and Android refuses an update that isn't. The app shows no ads. It sends anonymous crash reports and usage counts so bugs get fixed, never your songs or what you play.</p></details>
+  <details><summary>Where does the music come from?</summary><p>From you. Tunique plays the audio files on your phone and is not a streaming service. A short video in the app shows how to bring your music in.</p></details>
+  <details><summary>Is there an iPhone version?</summary><p>No, Tunique is for Android phones only.</p></details>
+  <details><summary>Do I need an account?</summary><p>No. You only sign in if you want friends or an online backup.</p></details>
+  <details><summary>What does it cost?</summary><p>Nothing. There is no subscription and no paid version.</p></details>
+</section>
+</main>
+
+<footer>
+  <p>Made by <a href="https://shourjya.me">Shourjya Chakraborty</a>. Send Tunique to someone who still owns their music.</p>
+  <button class="plain" data-share>Send to a friend</button>
+  <p class="fine">© 2026 Shourjya Chakraborty. All rights reserved. Free for personal use, see the <a href="https://github.com/sc-likes-to-code/tunique-releases/blob/main/LICENSE">licence</a> and the <a href="https://github.com/sc-likes-to-code/tunique-releases/releases">release notes</a>.</p>
+</footer>
+
+<div class="mini" id="mini" inert>
+  <canvas id="mini-wave" aria-hidden="true"></canvas>
+  <a href="#top" class="mini-now"><img id="mini-cover" src="img/chill.webp" alt="" width="44" height="44"><span><b id="mini-title">Chill</b><span id="mini-line">The Tunique tune</span></span></a>
+  <button class="play" data-play aria-label="Play"><svg viewBox="0 0 24 24" class="solid" aria-hidden="true"><path class="p" d="M8 5v14l11-7z"/><path class="s" d="M6.500 5h4v14h-4zM13.500 5h4v14h-4z"/></svg></button>
+  <a class="button small" data-download href="https://github.com/sc-likes-to-code/tunique-releases/releases/latest"><span data-download-short>Download</span></a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>
