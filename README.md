@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: Home, the player while a cover is swiped, and gold medals for goals" width="100%">
+<img src="images/banner.png" alt="Tunique: all your music, none of the noise. Shown on three phones: live lyrics, the player and Wrapped, in front of a glowing record" width="100%">
 
 <br><br>
 
