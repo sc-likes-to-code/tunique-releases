@@ -16,6 +16,7 @@ const SCREENS = [
   ['home', 'Home. Your most played songs and the right mix for the time of day.'],
   ['now-playing', 'The player takes the colours of the cover, and the cover leans with your phone.'],
   ['lyrics', 'Lyrics inside the player. Tap a line to jump there.'],
+  ['wrapped', 'Wrapped. Your year as a story, played with your own songs.'],
   ['friends', 'Friends. A ring glows around whoever is listening right now.'],
   ['blend', 'Blend. One playlist from what you and a friend both love.'],
   ['stats', 'Stats. Your hours, your top songs and your whole year.'],
@@ -576,7 +577,7 @@ function toast(text) {
 }
 
 const REPO = 'sc-likes-to-code/tunique-releases';
-let version = '1.11.1';
+let version = '1.12.0';
 function link(v, small, all) {
   version = v;
   const at = `https://github.com/${REPO}/releases/download/v${v}/Tunique-${v}`;

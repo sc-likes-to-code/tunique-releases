@@ -57,6 +57,12 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.12.0**
+
+- **A new Wrapped.** Your year or month as a story that plays your own songs: your first song, every minute and day, your moods, a guess at your number one, your top five and more. Share a picture of any scene.
+- **Blend:** songs you don't have download with one tap, in the version your friend has.
+- A broken file tapped right after opening no longer stops the music.
+
 **Version 1.11.1**
 
 - **Good songs are no longer skipped by mistake** when you tap one while another is still loading.
@@ -248,7 +254,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
         <li>Made from <b>both your most played songs</b>, starting with the ones you both love</li>
         <li>Shows whose favourite each song is</li>
         <li>Changes as you two listen. Play it, or save a copy as your own playlist</li>
-        <li>Download the songs you don't have yet</li>
+        <li>Download the songs you don't have with one tap, in the <b>version your friend has</b></li>
         <li>Off by default. You both turn it on, on each other's page in Friends</li>
       </ul>
     </td>
@@ -256,15 +262,16 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
   <tr>
     <td width="62%">
       <h3>Wrapped</h3>
-      <p>Your month or year in music, on one card.</p>
+      <p>Your month or year as a story, played with your own songs.</p>
       <ul>
-        <li><b>Minutes listened</b>, plays, and how many songs and artists</li>
-        <li>Your <b>top 5 songs</b> and top artists</li>
-        <li>Your longest streak, your biggest day, and whether you're a <b>morning person or a night owl</b></li>
-        <li><b>Share it as an image</b> in one tap</li>
+        <li>The song it began with, <b>every minute</b>, and a ring where you can touch any day</li>
+        <li><b>Guess your number one</b>, then see your top five and the artists you kept coming back to</li>
+        <li>Your moods, whether you're an early bird or a <b>night owl</b>, and a song you may have forgotten</li>
+        <li>The covers you play most light up the record, so nobody's looks like yours</li>
+        <li><b>Share a picture</b> of any scene, and save your top songs as a playlist</li>
       </ul>
     </td>
-    <td width="38%" align="center"><img src="images/wrapped.png" alt="Wrapped summary card" width="250"></td>
+    <td width="38%" align="center"><img src="images/wrapped.png" alt="Wrapped revealing the most played song" width="250"></td>
   </tr>
   <tr>
     <td width="38%" align="center"><img src="images/studio.png" alt="Studio screen" width="250"></td>
@@ -446,7 +453,7 @@ In Now Playing, tap the line of lyrics at the bottom. Then tap the share icon, o
 <details>
 <summary><b>Where is Wrapped?</b></summary>
 <br>
-Open the <b>Stats</b> tab and tap the sparkle icon at the top.
+Open the <b>Stats</b> tab and tap the sparkle icon at the top. The more you have listened, the more Wrapped has to tell.
 </details>
 
 <details>
