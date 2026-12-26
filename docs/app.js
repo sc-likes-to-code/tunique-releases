@@ -576,7 +576,7 @@ function toast(text) {
 }
 
 const REPO = 'sc-likes-to-code/tunique-releases';
-let version = '1.11.0';
+let version = '1.11.1';
 function link(v, small, all) {
   version = v;
   const at = `https://github.com/${REPO}/releases/download/v${v}/Tunique-${v}`;

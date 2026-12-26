@@ -57,6 +57,11 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.11.1**
+
+- **Good songs are no longer skipped by mistake** when you tap one while another is still loading.
+- Updating clears every "Can't be played" mark, and tapping a marked song tries it again.
+
 **Version 1.11.0**
 
 - **Tunique moves with your music:** the cover turns in 3D as you swipe or tilt your phone, the background flows with the beat, and the seek bar ripples.
