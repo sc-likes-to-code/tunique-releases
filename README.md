@@ -22,7 +22,7 @@ works offline and shows you what you really listen to.**
 
 <br><br>
 
-<b><a href="https://shourjya.me/tunique">See it move on shourjya.me/tunique</a></b>
+<b><a href="https://tunique.shourjya.me">See it move on tunique.shourjya.me</a></b>
 
 <br>
 
@@ -380,7 +380,7 @@ Notes for every version are on the [releases page](https://github.com/sc-likes-t
 
 Works on **Android 8.0 or newer**. You don't need a GitHub account.
 
-**The easy way:** open **[shourjya.me/tunique](https://shourjya.me/tunique)** on your phone and tap **Download**. The page picks the right file and shows each step.
+**The easy way:** open **[tunique.shourjya.me](https://tunique.shourjya.me)** on your phone and tap **Download**. The page picks the right file and shows each step.
 
 **Or from here:**
 

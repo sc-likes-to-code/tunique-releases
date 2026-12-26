@@ -592,13 +592,13 @@ fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then((r) => (r.ok 
 }).catch(() => {});
 
 async function share() {
-  const what = { title: 'Tunique', text: 'A free music player for Android. No ads, works offline, and we can see what each other is playing.', url: 'https://shourjya.me/tunique' };
+  const what = { title: 'Tunique', text: 'A free music player for Android. No ads, works offline, and we can see what each other is playing.', url: 'https://tunique.shourjya.me' };
   try {
     if (navigator.share) return await navigator.share(what);
     await navigator.clipboard.writeText(what.url);
     toast('Link copied. Paste it in a message.');
   } catch (e) {
-    if (e.name !== 'AbortError') toast('Copy this link: shourjya.me/tunique');
+    if (e.name !== 'AbortError') toast('Copy this link: tunique.shourjya.me');
   }
 }
 $$('[data-share]').forEach((b) => b.addEventListener('click', share));
@@ -625,7 +625,7 @@ $$('[data-download]').forEach((a) => a.addEventListener('click', (e) => {
 // Instagram, Facebook and others open links in their own small browser, which can't save files.
 if (android && /Instagram|FBAN|FBAV|FB_IAB|Snapchat|Line\/|Twitter|; wv\)/i.test(ua)) {
   $('#inapp').hidden = false;
-  const chrome = `intent://shourjya.me/tunique#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent('https://shourjya.me/tunique')};end`;
+  const chrome = `intent://tunique.shourjya.me#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent('https://tunique.shourjya.me')};end`;
   $('#open-chrome').href = chrome;
   $$('[data-download], [data-download-all]').forEach((a) => a.addEventListener('click', (e) => {
     e.preventDefault();
