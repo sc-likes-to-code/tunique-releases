@@ -152,6 +152,12 @@ input[type=range]::-moz-range-thumb { border: 0; width: 32px; height: 32px; bord
 .switch i::after { content: ''; position: absolute; left: 4px; top: 4px; width: 24px; height: 24px; border-radius: 50%; background: #fff; animation: thumb 3.2s infinite; }
 @keyframes track { 0%, 40% { background: #b8b2a8; } 55%, 100% { background: var(--amber); } }
 @keyframes thumb { 0%, 40% { transform: none; } 55%, 100% { transform: translateX(20px); } }
+.switch.off i, .switch.off i::after { animation-direction: reverse; }
+
+.samsung { margin-top: 40px; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
+.samsung p { padding: 0; }
+.samsung > p { max-width: 38em; }
+.samsung .steps { margin: 28px 0 32px; }
 
 .questions { max-width: 860px; }
 details { border-top: 1px solid var(--line); }
@@ -190,4 +196,6 @@ footer { padding: 110px var(--edge) 40px; display: grid; gap: 18px; justify-item
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .switch i { background: var(--amber); }
   .switch i::after { transform: translateX(20px); }
+  .switch.off i { background: #b8b2a8; }
+  .switch.off i::after { transform: none; }
 }

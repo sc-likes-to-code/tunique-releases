@@ -623,6 +623,16 @@ $$('[data-download]').forEach((a) => a.addEventListener('click', (e) => {
   }
 }));
 
+// tunique.shourjya.me/#samsung opens the Samsung steps.
+const samsung = $('#samsung');
+const openSamsung = () => {
+  if (location.hash !== '#samsung') return;
+  samsung.open = true;
+  samsung.scrollIntoView();
+};
+addEventListener('hashchange', openSamsung);
+if (document.readyState === 'complete') openSamsung(); else addEventListener('load', openSamsung);
+
 // Instagram, Facebook and others open links in their own small browser, which can't save files.
 if (android && /Instagram|FBAN|FBAV|FB_IAB|Snapchat|Line\/|Twitter|; wv\)/i.test(ua)) {
   $('#inapp').hidden = false;
