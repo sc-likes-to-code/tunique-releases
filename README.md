@@ -57,6 +57,14 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.12.1**
+
+- **No more freezing with a long history**, even with hundreds of thousands of Spotify plays.
+- **Two phones, one account:** plays, streaks and activity show on the other phone within seconds of opening it. Update Tunique on all your phones.
+- **New History and Settings**, both easier to look through.
+- **Your Spotify plays:** see which months you imported and delete the ones you don't want.
+- Fixed: every song could show "Can't be played" after opening the app.
+
 **Version 1.12.0**
 
 - **A new Wrapped.** Your year or month as a story that plays your own songs: your first song, every minute and day, your moods, a guess at your number one, your top five and more. Share a picture of any scene.
