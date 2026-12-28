@@ -57,6 +57,13 @@ works offline and shows you what you really listen to.**
 
 ## What's new
 
+**Version 1.12.2**
+
+- **Friends looks new:** see who is listening now, in the colours of their song. A friend's page shows what they play, how your weeks compare, and your Blend.
+- **A new "Watch how it works" video.**
+- **History asks before a swipe deletes**, and going back with a swipe no longer deletes by mistake.
+- **Samsung phones:** if Auto Blocker stops an update, Tunique shows what to do.
+
 **Version 1.12.1**
 
 - **No more freezing with a long history**, even with hundreds of thousands of Spotify plays.
